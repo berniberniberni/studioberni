@@ -1,0 +1,27 @@
+Projects: 
+digital: 
+    creative-coding: 
+    - Wurstfinger
+    - Chromestesia
+    - Cut out thing
+    - animation Figma (moving images)
+
+    Web-Design: 
+    - website MBK
+    - website cafe tiergarten
+    - website kunstverein
+
+    Interface design: 
+    - movement- based interfaces
+    - natural user interfaces-
+    - MML integrated user interfaces
+    - UX projects
+
+    Digital Cultural Heritage Projects: 
+    - museum collection project
+
+analogue:
+- graphic posters
+- drawings
+- textile
+- Illustration 

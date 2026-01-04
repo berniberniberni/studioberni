@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BERNI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="title" id="home-btn">BERNI</h1>
+            <nav class="menu">
+                <button class="menu-item" data-section="info">info</button>
+                <button class="menu-item active" data-section="work">work</button>
+            </nav>
+        </header>
+
+        <!-- View Controls -->
+        <div class="view-controls">
+            <span class="view-type">view:</span>
+            <button class="toggle-btn active" id="dots-toggle">dots</button>
+            <button class="toggle-btn" id="list-toggle">list</button>
+        </div>
+
+        <main class="content" id="main-content">
+            <div class="dots-container" id="dots-container"></div>
+
+            <!-- List View -->
+            <div class="list-view" id="list-view">
+                <div class="list-content" id="list-content">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+            </div>
+        </main>
+
+        <!-- Image Overlay -->
+        <div class="overlay-wrapper" id="overlay-wrapper">
+            <div class="overlay" id="image-overlay">
+                <div class="overlay-content">
+                    <div class="overlay-top-bar">
+                        <button class="overlay-close" id="close-overlay" aria-label="Close gallery">×</button>
+                        <div class="image-counter" id="image-counter">1/6</div>
+                    </div>
+                    <button class="overlay-arrow overlay-arrow-left" id="overlay-prev" aria-label="View previous image">‹</button>
+                    <div class="image-scroll" id="image-scroll">
+                        <!-- Images injected via JavaScript -->
+                    </div>
+                    <div class="overlay-description" id="overlay-description"></div>
+                    <button class="overlay-arrow overlay-arrow-right" id="overlay-next" aria-label="View next image">›</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Info Tooltip -->
+        <div class="info-tooltip" id="info-tooltip">
+            <div class="info-content"></div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-left">
+                <a href="mailto:bernadette.krezschmar@gmail.com">bernadette.krezschmar@gmail.com</a>
+            </div>
+            <div class="footer-center">
+                <button class="imprint-btn" id="imprint-btn">imprint</button>
+            </div>
+            <div class="footer-right">
+                <a href="https://instagram.com/berniberniberni" target="_blank">instagram</a>
+            </div>
+        </footer>
+
+        <!-- Imprint Overlay -->
+        <div class="imprint-overlay" id="imprint-overlay">
+            <div class="imprint-content">
+                <h3>Imprint</h3>
+                <p>Bernadette Krezschmar<br>
+                Designer & Creative Developer<br>
+                bernadette.krezschmar@gmail.com</p>
+                <button class="close-imprint" id="close-imprint">×</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

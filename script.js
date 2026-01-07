@@ -39,7 +39,7 @@ class Portfolio {
                 description: 'UX designer at academic publisher',
                 role: 'UX Designer',
                 details: 'UX/UI design, automated front-end testing, accessibility testing, web development, user research, prototyping, usability testing,DH2C project collaboration on connecting historical researchers with digital humanities tools, workshops and presentations',
-                date: 'May 2025 - present'
+                date: 'April 2025 - present'
             },
             {
                 title: 'Then We Take Berlin',
@@ -52,7 +52,14 @@ class Portfolio {
                 title: 'KBB',
                 description: 'art mediation, exhibition support',
                 details: 'art mediation, visitor service at Haus der Kulturen der Welt, Silent Green Kulturquartier, Akademie der Künster, ',
-                date: 'August 2021- February 2022'
+                date: 'April 2021- August 2022'
+            },
+             {
+                title: 'Open Structures Studio',
+                description: 'modular design studio',
+                role: 'Design Contribution and Museum Workshop Facilitation',
+                details: 'Design Contribution to modular design system,workshop and play-session facilitation at Design Museum Gent and SMAK Gent',
+                date: 'December 2020- February 2021'
             },
             {
                 title: 'Calzoleria Rivolta Milan',
@@ -65,11 +72,11 @@ class Portfolio {
         
         this.education = [
             {
-                title: 'LMU München',
+                title: 'LMU Munich University',
                 description: 'Master of Arts, Digital Cultural Heritage Studies',
-                role: 'computational methods in cultural heritage preservation',
-                details: 'open linked data, Machine Learning, 2D/3D modeling, AR/VR, GIS, photogrammetry, archival research, mueseum studies',
-                date: '2025- expected 2027'
+                role: 'Academic discipline at the intersection of Cultural Heritage Studies, Conservation Science, Archaeology, Museology, Computer and Information Science focusing on digital methods for the documentation, analysis, preservation, and dissemination of cultural heritage',
+                details: 'Open-Linked-Data, Machine Learning, 2D/3D modeling, AR/VR, GIS, photogrammetry, archival research, mueseum studies',
+                date: 'October 2025- expected 2027'
             },
             {
                 title: 'HTW Berlin',
@@ -120,14 +127,14 @@ class Portfolio {
                     link: 'https:cafetiergarten.berlin',
                     tools: 'HTML, CSS, JavaScript, UX/UI',
                     images: imageLibrary.project1,
-                    descriptionText: 'Web experience for Café Tiergarten, which reopenend in iconic Hansaviertel created with Figma, HTML, CSS, JS, Kirby, Shopify → <a href="https://cafetiergarten.com" target="_blank">visit site</a>',
+                    descriptionText: 'Web experience for Café Tiergarten, which reopenend in iconic Hansaviertel created with Figma, HTML, CSS, JS, Kirby, Shopify → <a href="https://cafetiergarten.com" target="_blank">cafetiergarten.berlin</a>',
                 },
                  { 
                     title: 'Sep Ruf Website', 
                     description: 'Redesign of architect Sep Ruf\'s website',
                     date: '2025',
                     tools: 'UX/UI, Figma, Prototyping',
-                    images: imageLibrary.project3,
+                    images: imageLibrary.project2,
                     descriptionText: 'Redesign of Website of 20th century architect Sep Ruf.'
                 },
                 { 
@@ -137,90 +144,58 @@ class Portfolio {
                     link: 'https://figma.com/LIUsNoodlehouse',
                     tools: 'UX/UI, Figma, Prototyping',
                     images: imageLibrary.project3,
-                    descriptionText: 'Redesign of the LIUs Noodlehouse touchpoints with a focus on joyful ordering flows.'
+                    descriptionText: 'Redesign of the LIUs Noodlehouse website with a focus on joyful ordering flows.'
+                },
+                { 
+                    title: 'OS Studio', 
+                    description: 'Design Contribution Modular Design Studio Open Structures Studio Brussels', 
+                    date: '2024',
+                    link: 'https://figma.com/LIUsNoodlehouse',
+                    tools: 'UX/UI, Figma, Prototyping',
+                    images: imageLibrary.project4,
+                    descriptionText: 'Design Contribution for Modular Design Studio Open Structures Studio Brussels, <a href="https://www.openstructures.net/" target="_blank">OpenStructures</a>, showcased at Design Museum Ghent and Industriemuseum Ghent, Code Tool features in <a href="https://www.damnmagazine.net/" target ="blank">DAMN Magazine</a> issue #91.'
+                },
+                   { 
+                    title: 'Creative Coding Projects',
+                    description: 'Various Creative Coding Projects including Data Visualization and Audio-Reactive Experiments', 
+                    date: '2023-2025',
+                    tools: 'P5.js, D3.js, Web Audio API',
+                    images: imageLibrary.project5,
+                    descriptionText: 'Various Creative Coding Projects including Data Visualization, Processing, Handtracking and more that can be found on my <a href="https://github.com/berni" target="_blank">GitHub</a> or <a href="https://editor.p5js.org/berniberniberni/sketches" target="_blank">P5.js</a>.'
+                },
+                   { 
+                    title: 'Serenity Square',
+                    description: 'Inclusive Natural User Interface for Wellness Application', 
+                    date: '2023-2025',
+                    tools: 'P5.js, D3.js, Web Audio API',
+                    images: imageLibrary.project6,
+                    descriptionText: 'Incluse Natural User Interface for Wellness Application focusing on motion studies and UI libraries for neurodivergent users, built with Figma, P5.js and Lottie and with self-made controller prototypes.'
                 },
                 { 
                     title: 'Haircare Branding and Webexperience', 
                     description: 'Design, UX/UI and Development for an e-commerce haircare brand', 
                     date: '2024',
                     tools: 'React, Node.js, MongoDB',
-                    images: imageLibrary.project9,
-                    descriptionText: 'Design, UX/UI and Development for an e-commerce haircare brand, including branding, product design, web experience and marketing materials.'
-                },
-                { 
-                    title: 'Fast Foodie',
-                    description: 'Foodsaving Mobile Application for food waste reduction', 
-                    date: '2023',
-                    link: 'https://figma.com/fitness-app',
-                    tools: 'Figma, Prototyping',
-                    images: imageLibrary.project4,
+                    images: imageLibrary.project8,
                     descriptionText: 'Design, UX/UI and Development for an e-commerce haircare brand, including branding, product design, web experience and marketing materials.'
                 },
                 { 
                     title: 'Graphic Design', 
-                    description: 'Several Graphic Design Projects including Poster and Social Media Design', 
+                    description: 'Various Graphic Design Projects including Poster and Social Media Design', 
                     date: '2023-2025',
                     tools: 'Adobe Illustrator,Figma',
                     images: imageLibrary.project10,
                     descriptionText: 'Several Graphic Design Projects including Poster and Social Media Design for various clients.'
                 },
                 { 
-                    title: 'Personal Computer', 
+                    title: 'HMIASITKM', 
                     description: 'Illustration Series on PC', 
                     date: '2025',
                     link: 'https://behance.net/brand-project',
                     tools: 'Illustrator, InDesign',
-                    images: imageLibrary.project5,
-                    descriptionText: 'Illustration Series exploring themes of technology and identity.'
+                    images: imageLibrary.project11,
+                    descriptionText: 'Drawing tool featuring knitting machine essentials'
                 },
-                {   
-                    title: 'Textile Collection', 
-                    description: 'Hand-woven textile series exploring sustainability', 
-                    date: '2021',
-                    link: 'https://exhibition.com/textiles',
-                    tools: 'Hand weaving, Natural dyes',
-                    images: imageLibrary.project7
-                },
-                { 
-                    title: 'Ceramic Installation', 
-                    description: 'Large-scale ceramic sculpture for public space', 
-                    date: '2021',
-                    link: 'https://gallery.com/ceramics',
-                    tools: 'Clay, Glazing, Kiln firing',
-                    images: imageLibrary.project8
-                },
-                { 
-                    title: 'Print Series', 
-                    description: 'Limited edition screen prints on paper', 
-                    date: '2020',
-                    link: 'https://printshop.com/series',
-                    tools: 'Screen printing, Typography',
-                    images: imageLibrary.project5
-                },
-                { 
-                    title: 'Stage Design', 
-                    description: 'Set design for contemporary dance performance', 
-                    date: '2020',
-                    link: 'https://theater.com/stage-design',
-                    tools: 'Scenography, Mixed media',
-                    images: imageLibrary.project4
-                },
-                { 
-                    title: 'Book Design', 
-                    description: 'Editorial design for poetry collection', 
-                    date: '2019',
-                    link: 'https://publisher.com/poetry-book',
-                    tools: 'InDesign, Typography, Binding',
-                    images: imageLibrary.project3
-                },
-                { 
-                    title: 'Exhibition Design', 
-                    description: 'Curatorial and spatial design for group exhibition', 
-                    date: '2019',
-                    link: 'https://museum.com/exhibition',
-                    tools: 'Spatial design, Curation',
-                    images: imageLibrary.project1
-                }
             ]
         };
 
@@ -237,38 +212,80 @@ class Portfolio {
                         date: '2025'
                     },
                     {
+                        title: 'Sep Ruf Website Redesign',
+                        description: 'Website for 20th century architect Sep Ruf Foundation with clear navigation and archival access.',
+                        role: 'Product Designer',
+                        details: 'UX/UI, Prototyping',
+                        date: '2025'
+                    },
+                    {
                         title: 'LIUs Noodlehouse',
                         description: 'Order flows and site redesign for a Berlin restaurant.',
                         role: 'Product Designer',
                         details: 'UX/UI, Prototyping, Webflow hand-off',
-                        date: '2024'
+                        date: '2023'
                     },
                     {
-                        title: 'Mobile Training App',
-                        description: 'Motion studies and UI library for a wellness product.',
+                        title: 'Denkmal Podcast App',
+                        description: 'Podcast app concept and database design for cultural heritage platform with Hamburgs OO Denkmalamtdata',
                         role: 'Lead UI/UX Designer',
-                        details: 'Figma, Lottie, design systems',
-                        date: '2023'
+                        details: 'Figma',
+                        date: '2021'
+                    },
+                       {
+                        title: 'Movement-based Interfaces for immersive Sketching Technologies',
+                        description: 'Development of movement-based interaction techniques for 3D sketching applications in VR with dance performers and body movement experts',
+                        role: 'Lead UI/UX',
+                        details: 'Figma, Unity, C#, Motion Capture integration',
+                        date: '2022'
+                    },
+                    {
+                        title: 'Fast Foodie',
+                        description: 'Mobile app concept and database design for food saving platform ',
+                        role: 'Lead UI/UX Designer',
+                        details: 'Figma, PostgresQL, REST API design',
+                        date: '2021'
                     }
                 ]
             },
             {
-                title: 'Creative Coding',
+                title: 'Tools',
                 color: '#A60808',
                 items: [
                     {
-                        title: 'Data Visualization',
-                        description: 'Interactive dashboard translating climate data into responsive stories.',
-                        role: 'Creative Technologist',
+                        title: 'Wurstfinger',
+                        description: 'Handtracking visualizer exploring gesture-based interaction.',
+                        role: 'Creative Technologist, Developer',
                         details: 'D3.js, Python, API integrations',
-                        date: '2023'
+                        date: '2025'
+                    },
+                    {
+                        title: 'Machine Learning Application for Coin Dating Methods',
+                        description: 'ML Application for Evaluating Numesmatic Dating Methods',
+                        role: 'Design & Development',
+                        details: 'python, ML',
+                        date: '2025',
+                    },
+                    {
+                        title: 'Serenity Square',
+                        description: 'Inclusive Natural User Interface for Wellness Application',
+                        role: 'UX/UI Designer & Developer',
+                        details: 'P5.js, Figma, Lottie, Prototyping',
+                        date: '2024'
+                    },
+                    {
+                        title: 'Help Mom I got stuck in my knitting machine',
+                        description: 'drawing tool featuring knitting machine essentials',
+                        role: 'Design & Development ',
+                        details: 'p5.js, Figma',
+                        date: '2024'
                     },
                     {
                         title: 'Chromestesia',
                         description: 'Audio-reactive experiments that map sound to color and form.',
-                        role: 'Creative Coder',
+                        role: 'Developer & Sound Artist',
                         details: 'p5.js, Web Audio API, generative design',
-                        date: 'ongoing'
+                        date: '2023'
                     }
                 ]
             },
@@ -277,19 +294,27 @@ class Portfolio {
                 color: '#A60808',
                 items: [
                     {
-                        title: 'Brand Identity',
-                        description: 'Visual system and editorial assets for an early-stage startup.',
+                        title: 'Poster Design',
+                        description: 'Poster Design for Wine Fest',
                         role: 'Art Director',
                         details: 'Illustrator, InDesign, motion templates',
                         date: '2022'
                     },
                     {
-                        title: 'Book Design',
-                        description: 'Editorial design for a poetry collection and exhibition reader.',
+                        title: 'Belgique, Belgique',
+                        description: 'Editorial design for magazine on final BA collectoon',
                         role: 'Graphic Designer',
                         details: 'Typography, layout, print production',
-                        date: '2019'
-                    }
+                        date: '2021'
+                    },
+                    {
+                        title: 'Groote Kranten',
+                        description: 'Print Collection on Paper and Textile for Minor Publication',
+                        role: 'Graphic Design',
+                        details: 'Typography, layout, print production',
+                        date: '2021'
+                    },
+
                 ]
             },
             {
@@ -305,34 +330,34 @@ class Portfolio {
                     },
                     {
                         title: 'Stage & Costume Experiments',
-                        description: 'Textile-driven scenography sketches for contemporary dance.',
-                        role: 'Scenographer',
+                        description: 'Textile-driven scenography sketches for film Les-nuit interdits',
+                        role: 'Scenographer and Costume',
                         details: 'Pattern design, modular costumes, set design',
                         date: '2020'
                     }
                 ]
             },
-            {
-                title: 'Research',
+            { title: 'Research',
                 color: '#A60808',
                 items: [
                     {
-                        title: 'Digital Culture Essays',
-                        description: 'Writing on digital cultural heritage, accessibility, and creative tech.',
+                        title: 'Visual Similiarity Search for Digital Cultural Heritage - a critical review',
+                        description: 'research proposal for the design of a visual similarity search system for digital cultural heritage collections with focus on ethical implications and user needs',
                         role: 'Researcher & Author',
-                        details: 'Case studies, talks, publication drafts',
+                        details: 'case study Training the Archive',
                         date: '2025'
                     },
                     {
-                        title: 'Process Documentation',
-                        description: 'Reflective notes capturing UX research and prototyping lessons.',
+                        title: ' 3D Scans of museum artefacts as solutions in Resititution debates?',
+                        description: 'paper reflecting on the state of the art restitution debate in Germany with focus on 3D printed replicas',
                         role: 'Writer',
-                        details: 'Workshop summaries, internal knowledge base',
-                        date: 'ongoing'
-                    }
+                        details: 'SoA European Frameworks, Case Studies, Ethical Considerations',
+                        date: '2021'
+                    },
                 ]
             },
         ];
+        
         
         this.init();
     }

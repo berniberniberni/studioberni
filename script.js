@@ -11,7 +11,7 @@ const imageLibrary = {
     project6: buildImagePaths('digital', 'project6', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg']),
     project7: buildImagePaths('digital', 'project7', ['1.jpg', '2.jpg']),
     //project8: buildImagePaths('digital', 'project8', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg']),
-    project9: buildImagePaths('digital', 'project9', ['1.jpg', '2.jpg']),
+    //project9: buildImagePaths('digital', 'project9', ['1.jpg', '2.jpg']),
     project10: buildImagePaths('digital', 'project10', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg','7.jpg','8.jpg'])
 };
 
@@ -25,6 +25,7 @@ class Portfolio {
         this.isListView = false;
         this.currentImageSet = [];
         this.currentProjectTitle = '';
+        this.isTouch = window.matchMedia('(hover: none), (pointer: coarse)').matches;
         
         this.workExperience = [
             {
@@ -417,6 +418,16 @@ class Portfolio {
             e.stopPropagation();
             this.scrollGallery('right');
         });
+        document.getElementById('overlay-prev').addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            this.scrollGallery('left');
+        }, { passive: false });
+        document.getElementById('overlay-next').addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            this.scrollGallery('right');
+        }, { passive: false });
 
         // Close overlay button
         closeButton.addEventListener('click', () => this.closeOverlay());
@@ -456,6 +467,8 @@ class Portfolio {
                 this.closeOverlay();
             }
         });
+
+        this.setupSwipeHandlers();
     }
 
     toggleView() {
@@ -646,8 +659,14 @@ class Portfolio {
         document.querySelector(`[data-section="${section}"]`).classList.add('active');
 
         this.currentSection = section;
-        
-        if (this.isListView) {
+
+        if (section === 'info') {
+            this.isListView = true;
+            this.generateListView();
+            document.getElementById('list-view').classList.add('active');
+            document.getElementById('dots-toggle').classList.remove('active');
+            document.getElementById('list-toggle').classList.add('active');
+        } else if (this.isListView) {
             this.generateListView();
         } else {
             this.generateDots();
@@ -720,11 +739,21 @@ class Portfolio {
     }
 
     setupMediaDot(dot, index) {
-        dot.addEventListener('mouseenter', () => {
-            this.currentProjectIndex = index % this.projects[this.currentSection].length;
+        const handler = () => {
+            const visibleProjects = this.getVisibleProjects();
+            if (!visibleProjects.length) {
+                return;
+            }
+            this.currentProjectIndex = index % visibleProjects.length;
             this.currentImageIndex = 0;
             this.showImageOverlay();
-        });
+        };
+
+        if (this.isTouch) {
+            dot.addEventListener('click', handler);
+        } else {
+            dot.addEventListener('mouseenter', handler);
+        }
     }
 
     showInfoTooltip(event, workItem) {
@@ -766,12 +795,17 @@ class Portfolio {
         scrollContainer.innerHTML = '';
         this.currentImageIndex = 0;
 
-        const currentProject = this.currentSection === 'info' ? null : this.projects[this.currentSection][this.currentProjectIndex];
+        const visibleProjects = this.currentSection === 'info' ? [] : this.getVisibleProjects();
+        const currentProject = visibleProjects[this.currentProjectIndex];
         const isInfoSection = this.currentSection === 'info';
         const projectImages = currentProject ? this.getProjectImages(currentProject) : [];
+        if (!isInfoSection && !projectImages.length) {
+            this.closeOverlay();
+            return;
+        }
         const imageSources = isInfoSection
             ? this.buildPlaceholderSet('Info')
-            : (projectImages.length ? projectImages : this.buildPlaceholderSet(currentProject?.title || 'Work'));
+            : projectImages;
         const totalImages = imageSources.length || this.totalImages;
 
         this.currentImageSet = imageSources;
@@ -794,11 +828,54 @@ class Portfolio {
     }
 
     getProjectImages(project) {
-        if (project && Array.isArray(project.images) && project.images.length) {
+        if (project && Array.isArray(project.images)) {
             return project.images;
         }
-        const label = project?.title || 'Work';
-        return this.buildPlaceholderSet(label);
+        return [];
+    }
+
+    getVisibleProjects() {
+        const projects = this.projects[this.currentSection] || [];
+        return projects.filter(project => {
+            if (!project || project.hidden) {
+                return false;
+            }
+            return Array.isArray(project.images) && project.images.length;
+        });
+    }
+
+    setupSwipeHandlers() {
+        const scrollContainer = document.getElementById('image-scroll');
+        if (!scrollContainer) return;
+
+        let startX = 0;
+        let startY = 0;
+        let tracking = false;
+
+        scrollContainer.addEventListener('touchstart', (e) => {
+            if (!this.overlayWrapper.classList.contains('active')) return;
+            const touch = e.touches[0];
+            startX = touch.clientX;
+            startY = touch.clientY;
+            tracking = true;
+        }, { passive: true });
+
+        scrollContainer.addEventListener('touchmove', (e) => {
+            if (!tracking) return;
+            const touch = e.touches[0];
+            const dx = touch.clientX - startX;
+            const dy = touch.clientY - startY;
+
+            if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 30) {
+                e.preventDefault();
+                tracking = false;
+                this.scrollGallery(dx > 0 ? 'left' : 'right');
+            }
+        }, { passive: false });
+
+        scrollContainer.addEventListener('touchend', () => {
+            tracking = false;
+        });
     }
 
     buildPlaceholderSet(label) {

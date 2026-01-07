@@ -4,15 +4,15 @@ const buildImagePaths = (rootFolder, projectFolder, files) => {
 
 const imageLibrary = {
     project1: buildImagePaths('digital', 'project1', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg']),
-    project2: buildImagePaths('digital', 'project2', ['3.jpg', '4.jpg', '5.jpg']),
-    project3: buildImagePaths('digital', 'project3', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg']),
-    project4: buildImagePaths('digital', 'project4', ['1.jpg', '2.jpg', '3.jpg', '4.jpg']),
-    project5: buildImagePaths('digital', 'project5', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg']),
-    project6: buildImagePaths('digital', 'project6', ['1.jpg', '2.jpg']),
-    project7: buildImagePaths('digital', 'project7', ['1.jpg', '2.jpg', '3.jpg']),
-    project8: buildImagePaths('digital', 'project8', ['1.jpg', '2.jpg', '3.jpg']),
-    project9: buildImagePaths('digital', 'project9', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg']),
-    project10: buildImagePaths('analogue', 'project10', ['1.jpg', '2.jpg', '3.jpg'])
+    project2: buildImagePaths('digital', 'project2', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg']),
+    project3: buildImagePaths('digital', 'project3', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg']),
+    project4: buildImagePaths('digital', 'project4', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg']),
+    project5: buildImagePaths('digital', 'project5', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg','8.jpg','9.jpg','10.jpg','11.jpg']),
+    project6: buildImagePaths('digital', 'project6', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg']),
+    project7: buildImagePaths('digital', 'project7', ['1.jpg', '2.jpg']),
+    //project8: buildImagePaths('digital', 'project8', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg']),
+    project9: buildImagePaths('digital', 'project9', ['1.jpg', '2.jpg']),
+    project10: buildImagePaths('digital', 'project10', ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg','7.jpg','8.jpg'])
 };
 
 class Portfolio {
